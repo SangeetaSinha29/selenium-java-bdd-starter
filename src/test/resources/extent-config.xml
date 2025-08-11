@@ -1,0 +1,10 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <reportName>Selenium BDD Test Report</reportName>
+        <documentTitle>Automation Report</documentTitle>
+        <protocol>HTTPS</protocol>
+        <theme>STANDARD</theme>
+    </configuration>
+</extentreports>

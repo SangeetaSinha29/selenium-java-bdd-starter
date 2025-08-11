@@ -1,0 +1,13 @@
+
+# Maven
+target/
+*.log
+*.tmp
+.idea/
+.project
+.classpath
+.settings/
+.vscode/
+*.iml
+# OS
+.DS_Store
